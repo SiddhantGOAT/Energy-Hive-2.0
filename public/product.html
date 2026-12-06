@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buy or request an Energy Hive portable solar power and cooling hub.">
+    <title>Buy Energy Hive | Portable Solar Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="legal-page product-page">
+    <nav class="navbar">
+        <div class="nav-container">
+            <a class="nav-logo" href="index.html"><i class="fas fa-leaf"></i> Energy Hive</a>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="solution.html" class="nav-link">Solution</a>
+                <a href="impact.html" class="nav-link">Impact</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="product.html" class="nav-link nav-buy active">Buy</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme"><i class="fas fa-moon"></i></button>
+            </div>
+            <div class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="product-detail-section">
+            <div class="container">
+                <div class="breadcrumbs"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Energy Hive</span></div>
+                <div class="product-detail">
+                    <div class="product-gallery">
+                        <div class="product-main-image">
+                            <span class="product-stock"><i class="fas fa-circle"></i> Pre-orders open</span>
+                            <img id="productImage" src="images/energy-hive-light.jpeg" alt="Energy Hive portable solar power and cooling hub">
+                        </div>
+                        <div class="product-thumbnails" aria-label="Product views">
+                            <button type="button" class="product-thumb active" data-image="images/energy-hive-light.jpeg" aria-label="View the product on a light background">
+                                <img src="images/energy-hive-light.jpeg" alt="">
+                            </button>
+                            <button type="button" class="product-thumb" data-image="images/energy-hive-dark.jpeg" aria-label="View the product on a dark background">
+                                <img src="images/energy-hive-dark.jpeg" alt="">
+                            </button>
+                            <button type="button" class="product-thumb" data-image="images/circuit-diagram.png" aria-label="View circuit diagram">
+                                <img src="images/circuit-diagram.png" alt="">
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-purchase">
+                        <p class="product-kicker">Portable solar & cooling system</p>
+                        <h1>Energy Hive</h1>
+                        <div class="product-rating" aria-label="Product concept rating">
+                            <span>★★★★★</span>
+                            <small>Designed for rural communities</small>
+                        </div>
+                        <p class="product-price" id="productPrice">₹3,775</p>
+                        <p class="upi-payment-note"><i class="fas fa-mobile-screen-button"></i> UPI payment to <strong>9911587321@kotakbank</strong></p>
+                        <p class="product-description">A single portable hub that brings together solar generation, battery storage, thermoelectric cooling, lighting, and device charging.</p>
+
+                        <div class="purchase-options">
+                            <div class="option-block">
+                                <div class="option-heading"><span>Purpose</span></div>
+                                <div class="purpose-options" role="radiogroup" aria-label="Choose intended use">
+                                    <button type="button" class="purpose-option active" role="radio" aria-checked="true">Community</button>
+                                    <button type="button" class="purpose-option" role="radio" aria-checked="false">Healthcare</button>
+                                    <button type="button" class="purpose-option" role="radio" aria-checked="false">Education</button>
+                                </div>
+                            </div>
+                            <div class="quantity-row">
+                                <span>Quantity</span>
+                                <div class="quantity-control">
+                                    <button type="button" id="decreaseQuantity" aria-label="Decrease quantity">−</button>
+                                    <input id="productQuantity" type="number" value="1" min="1" max="100" aria-label="Quantity">
+                                    <button type="button" id="increaseQuantity" aria-label="Increase quantity">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="button" id="buyNowButton" class="buy-now-button" aria-controls="upiPaymentPanel" aria-expanded="false">
+                            <i class="fas fa-qrcode"></i> Pay ₹3,775 with UPI
+                        </button>
+                        <div id="upiPaymentPanel" class="upi-payment-panel" hidden>
+                            <div id="upiQrCode" class="upi-qr-code" role="img" aria-label="UPI payment QR code"></div>
+                            <p class="upi-qr-caption">Scan with any UPI app to pay</p>
+                            <p class="upi-payment-details">Pay <strong id="upiPaymentAmount">₹3,775</strong> to <strong>9911587321@kotakbank</strong></p>
+                            <a id="upiPaymentLink" class="upi-open-app" href="upi://pay?pa=9911587321%40kotakbank&amp;pn=Energy%20Hive&amp;am=3775&amp;cu=INR">Open UPI app</a>
+                            <p id="upiQrStatus" class="upi-qr-status" role="status"></p>
+                        </div>
+                        <a class="product-contact-link" href="mailto:pandey28siddhant@gmail.com?subject=Energy Hive purchase enquiry">
+                            Or contact the team directly
+                        </a>
+
+                        <div class="delivery-notes">
+                            <div><i class="fas fa-solar-panel"></i><span><strong>Clean power</strong><small>100% solar generation</small></span></div>
+                            <div><i class="fas fa-shield-halved"></i><span><strong>Built for resilience</strong><small>Battery backup support</small></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section product-specs-section">
+            <div class="container">
+                <h2 class="section-title">Built for essential work</h2>
+                <p class="section-subtitle">Every feature is designed around reliable off-grid power and preservation.</p>
+                <div class="specs-grid">
+                    <article class="spec-card"><i class="fas fa-solar-panel"></i><h3>Solar generation</h3><p>Foldable panel system for clean, renewable power collection.</p></article>
+                    <article class="spec-card"><i class="fas fa-battery-full"></i><h3>Battery storage</h3><p>Integrated battery reserve for night-time and outage support.</p></article>
+                    <article class="spec-card"><i class="fas fa-snowflake"></i><h3>Thermoelectric cooling</h3><p>Protect produce, milk, medicines, and temperature-sensitive goods.</p></article>
+                    <article class="spec-card"><i class="fas fa-bolt"></i><h3>Multiple outputs</h3><p>USB charging, LED lighting, DC fan, and 12V power connections.</p></article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom"><p>© 2026 Energy Hive · <a href="privacy-policy.html">Privacy</a> · <a href="terms-and-conditions.html">Terms</a></p></div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

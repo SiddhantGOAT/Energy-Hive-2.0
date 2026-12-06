@@ -6,13 +6,15 @@ The website introduces the concept, its intended uses, and its community impact.
 
 **[Visit the live website](https://energyhive.web.app)**
 
-## Website previews
+## Energy Hive visuals
 
-Click either preview to open the corresponding page.
+These project images are clickable links to the live website.
 
-[![Energy Hive home page](https://image.thum.io/get/width/1200/crop/800/noanimate/https://energyhive.web.app/)](https://energyhive.web.app)
+[![Energy Hive field-use concept](public/images/field-deployment.png)](https://energyhive.web.app)
 
-[![Energy Hive product and payment page](https://image.thum.io/get/width/1200/crop/800/noanimate/https://energyhive.web.app/product.html)](https://energyhive.web.app/product.html)
+[![Energy Hive energy monitoring dashboard](public/images/data-analytics.png)](https://energyhive.web.app)
+
+[![Energy Hive portable hub concept](public/images/energy-hive-light.jpeg)](https://energyhive.web.app/product.html)
 
 ## Pages
 
